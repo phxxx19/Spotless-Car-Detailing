@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotless Car Detailing | 24/7 Premium Detailing Mississauga</title>
+  <style>
+    /* Global Styles */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #0d0d0f;
+      color: #e5e5e7;
+      line-height: 1.6;
+    }
+
+    /* Header & Nav */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 2rem;
+      background-color: rgba(18, 18, 22, 0.95);
+      border-bottom: 1px solid #222;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-name {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #fff;
+    }
+    .badge {
+      background-color: #22c55e;
+      color: #000;
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 12px;
+      text-transform: uppercase;
+    }
+    nav a {
+      color: #aaa;
+      text-decoration: none;
+      margin-left: 1.5rem;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      color: #fff;
+    }
+    .nav-btn {
+      background-color: #3b82f6;
+      color: #fff !important;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 4rem 1.5rem;
+      text-align: center;
+      background: linear-gradient(180deg, #16161a 0%, #0d0d0f 100%);
+    }
+    .rating-banner {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #1e1e24;
+      padding: 6px 16px;
+      border-radius: 20px;
+      border: 1px solid #333;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+    }
+    .stars {
+      color: #f59e0b;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      color: #fff;
+      margin-bottom: 1rem;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #9ca3af;
+      max-width: 650px;
+      margin: 0 auto 2rem;
+    }
+    .hero-actions {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .call-btn, .quote-btn {
+      padding: 0.85rem 1.75rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+    }
+    .call-btn {
+      background-color: #3b82f6;
+      color: #fff;
+    }
+    .quote-btn {
+      background-color: #1f2937;
+      color: #fff;
+      border: 1px solid #374151;
+    }
+
+    /* Key Features */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+    }
+    .feature-card {
+      background-color: #16161a;
+      padding: 1.5rem;
+      border-radius: 10px;
+      border: 1px solid #26262c;
+    }
+    .feature-card h3 {
+      color: #fff;
+      margin-bottom: 0.5rem;
+    }
+    .feature-card p {
+      color: #9ca3af;
+      font-size: 0.9rem;
+    }
+
+    /* Section Headers */
+    .section-title {
+      font-size: 2rem;
+      color: #fff;
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    /* Gallery Grid */
+    .gallery-section {
+      max-width: 1100px;
+      margin: 4rem auto;
+      padding: 0 1.5rem;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 15px;
+      align-items: start;
+    }
+    .gallery-item {
+      background-color: #16161a;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #26262c;
+    }
+    
+    /* Photo sizing */
+    .gallery-item.photo-item {
+      aspect-ratio: 4 / 3;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* PORTRAIT VIDEO FIX (Prevents zooming/cropping vertical video) */
+    .gallery-item.video-item {
+      aspect-ratio: 9 / 16; /* Vertical phone aspect ratio */
+      max-height: 520px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .gallery-item video {
+      width: 100%;
+      height: 100%;
+      object-fit: contain; /* Keeps full portrait view without cutting off top/bottom */
+      background: #000;
+      display: block;
+    }
+
+    /* Reviews Section */
+    .reviews-section {
+      max-width: 1000px;
+      margin: 4rem auto;
+      padding: 0 1.5rem;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .review-card {
+      background-color: #16161a;
+      padding: 1.5rem;
+      border-radius: 12px;
+      border: 1px solid #26262c;
+    }
+    .review-card p {
+      color: #d1d5db;
+      font-style: italic;
+      margin: 0.75rem 0;
+      font-size: 0.95rem;
+    }
+    .reviewer {
+      color: #3b82f6;
+      font-weight: 600;
+      font-size: 0.85rem;
+    }
+
+    /* Booking Form */
+    .booking-section {
+      max-width: 700px;
+      margin: 4rem auto;
+      padding: 2.5rem 1.5rem;
+      background-color: #16161a;
+      border-radius: 16px;
+      border: 1px solid #26262c;
+    }
+    .quote-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+      margin-top: 1.5rem;
+    }
+    .form-row {
+      display: flex;
+      gap: 1rem;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 0.4rem;
+    }
+    .form-group label {
+      font-size: 0.85rem;
+      color: #d1d5db;
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      padding: 0.8rem;
+      background-color: #0d0d0f;
+      border: 1px solid #333;
+      border-radius: 6px;
+      color: #fff;
+      outline: none;
+    }
+    .submit-btn {
+      padding: 1rem;
+      background-color: #3b82f6;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2.5rem 1rem;
+      border-top: 1px solid #222;
+      color: #6b7280;
+      font-size: 0.9rem;
+    }
+    footer a {
+      color: #3b82f6;
+      text-decoration: none;
+    }
+
+    @media (max-width: 600px) {
+      .form-row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <div class="brand">
+      <span class="brand-name">Spotless Car Detailing</span>
+      <span class="badge">Open 24/7</span>
+    </div>
+    <nav>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#book" class="nav-btn">Get a Quote</a>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="rating-banner">
+      <span class="stars">★★★★★</span>
+      <span>5.0 Star Rating (91+ Google Reviews)</span>
+    </div>
+    <h1>Mississauga's Premier 24/7 Car Detailing</h1>
+    <p>Showroom quality for daily drivers, luxury vehicles, and sports cars. We bring your ride back to life—anytime, day or night.</p>
+    
+    <div class="hero-actions">
+      <a href="tel:6474909650" class="call-btn">Call (647) 490-9650</a>
+      <a href="#book" class="quote-btn">Request Online Quote</a>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="features">
+    <div class="feature-card">
+      <h3>⏰ 24/7 Service</h3>
+      <p>Flexible scheduling around the clock to fit your busy lifestyle.</p>
+    </div>
+    <div class="feature-card">
+      <h3>🏎️ Dealership Finish</h3>
+      <p>Specialized interior & exterior care for sports cars, Corvettes, and daily drivers.</p>
+    </div>
+    <div class="feature-card">
+      <h3>📍 Central Location</h3>
+      <p>Conveniently located at 3880 Grand Park Dr, Mississauga.</p>
+    </div>
+  </section>
+
+  <!-- RECENT WORK SHOWCASE -->
+  <section class="gallery-section" id="gallery">
+    <h2 class="section-title">Recent Work Showcase</h2>
+    <div class="gallery-grid">
+      
+      <!-- PORTRAIT VIDEO ITEM -->
+      <div class="gallery-item video-item">
+        <video controls autoplay loop muted playsinline>
+          <source src="video1.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <!-- PHOTO ITEMS (.jpg format) -->
+      <div class="gallery-item photo-item"><img src="photo1.jpg" alt="Detailing Work 1"></div>
+      <div class="gallery-item photo-item"><img src="photo2.jpg" alt="Detailing Work 2"></div>
+      <div class="gallery-item photo-item"><img src="photo3.jpg" alt="Detailing Work 3"></div>
+      <div class="gallery-item photo-item"><img src="photo4.jpg" alt="Detailing Work 4"></div>
+      <div class="gallery-item photo-item"><img src="photo5.jpg" alt="Detailing Work 5"></div>
+
+    </div>
+  </section>
+
+  <!-- GOOGLE REVIEWS -->
+  <section class="reviews-section" id="reviews">
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="reviews-grid">
+      
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"I hired Spotless Mobile Car Detailing to do my Corvette and it turned out perfect! It looked like I just got it from the dealership!"</p>
+        <span class="reviewer">- Michael K.</span>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"These guys are young hustlers and John is a very good worker. Will for sure come back. He is my number one guy to go to now."</p>
+        <span class="reviewer">- Antonio B.</span>
+      </div>
+
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>"These guys are the best to do it. Hit them up if you want your car looking absolutely great. Shout out John!"</p>
+        <span class="reviewer">- Angelina G.</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- QUOTE FORM -->
+  <section class="booking-section" id="book">
+    <h2 class="section-title" style="margin-bottom: 0.5rem;">Request a Free Quote</h2>
+    <p style="text-align: center; color: #9ca3af;">Fill out the form below or call us directly at <strong>(647) 490-9650</strong>.</p>
+
+    <form class="quote-form">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" placeholder="John Doe" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="(647) 000-0000" required>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="vehicle">Vehicle Make & Model</label>
+          <input type="text" id="vehicle" placeholder="e.g. 2022 Chevy Corvette / Honda Civic" required>
+        </div>
+        <div class="form-group">
+          <label for="service">Service Needed</label>
+          <select id="service" required>
+            <option value="" disabled selected>Select Service...</option>
+            <option value="Full Detail">Full Detail (Interior & Exterior)</option>
+            <option value="Interior Deep Clean">Interior Deep Clean & Carpet Shampoo</option>
+            <option value="Exterior Wash & Polish">Exterior Wash & Paint Restoration</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="notes">Special Requests / Details</label>
+        <textarea id="notes" rows="4" placeholder="Tell us about the vehicle condition or preferred time..."></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Send Quote Request</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>Spotless Car Detailing</strong> | 3880 Grand Park Dr, Mississauga, ON L5B 0A5</p>
+    <p>Open 24 Hours | Phone: <a href="tel:6474909650">(647) 490-9650</a></p>
+  </footer>
+
+</body>
+</html>
